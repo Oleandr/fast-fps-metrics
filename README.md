@@ -126,7 +126,7 @@ Example `frametimes.txt`:
 
 ### Requirements
 
-- Python 3.7+
+- Python 3.10+
 - C++14 compatible compiler
 - setuptools
 
