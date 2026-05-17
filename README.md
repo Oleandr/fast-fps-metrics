@@ -28,7 +28,7 @@ pip install fast-fps-metrics
 ```bash
 conda create -n test-fastfps python=3.14
 conda activate test-fastfps
-conda install -c olean fast-fps-metrics
+conda install -c oleandr fast-fps-metrics
 python -m fast_fps_metrics.cli
 ```
 
