@@ -6,7 +6,9 @@ source:
   path: ..
 
 build:
-  number: 0
+  number: 1
+  entry_points:
+    - fast-fps-metrics = fast_fps_metrics.cli:main
   script: "{{ PYTHON }} -m pip install . --no-deps --ignore-installed -vv"
 
 requirements:
@@ -27,6 +29,7 @@ test:
   imports:
     - fast_fps_metrics
   commands:
+    - fast-fps-metrics --help
     - python -m fast_fps_metrics.cli --help
 
 about:
