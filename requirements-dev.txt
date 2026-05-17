@@ -1,0 +1,9 @@
+# Development dependencies
+setuptools>=45
+wheel
+build
+twine
+pytest
+black
+flake8
+mypy

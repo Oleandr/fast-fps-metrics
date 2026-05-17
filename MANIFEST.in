@@ -1,0 +1,5 @@
+include README.md
+include LICENSE
+recursive-include src *.cpp *.h
+recursive-include fast_fps_metrics *.py
+recursive-include fast_fps_metrics sample_frametimes.txt

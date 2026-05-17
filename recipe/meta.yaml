@@ -1,0 +1,46 @@
+package:
+  name: fast-fps-metrics
+  version: "0.1.0"
+
+source:
+  path: ..
+
+build:
+  number: 0
+  script: "{{ PYTHON }} -m pip install . --no-deps --ignore-installed -vv"
+
+requirements:
+  build:
+    - {{ compiler('cxx') }}
+    - python >=3.10
+    - setuptools >=68
+    - wheel
+  host:
+    - python >=3.10
+    - pip
+    - setuptools >=68
+    - wheel
+  run:
+    - python >=3.10
+
+test:
+  imports:
+    - fast_fps_metrics
+  commands:
+    - python -m fast_fps_metrics.cli --help
+
+about:
+  home: https://github.com/Oleandr/fast-fps-metrics
+  license: MIT
+  license_family: MIT
+  license_file: LICENSE
+  summary: Fast FPS metrics calculation with C++ extension
+  description: |
+    A high-performance Python package for calculating FPS metrics from frame time data.
+    Built with a C++ extension for fast calculations.
+  doc_url: https://github.com/Oleandr/fast-fps-metrics
+  dev_url: https://github.com/Oleandr/fast-fps-metrics
+
+extra:
+  recipe-maintainers:
+    - Oleandr
