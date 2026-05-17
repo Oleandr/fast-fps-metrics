@@ -23,6 +23,15 @@ A high-performance Python package for calculating FPS metrics from frame time da
 pip install fast-fps-metrics
 ```
 
+### Anaconda Example
+
+```bash
+conda create -n test-fastfps python=3.14
+conda activate test-fastfps
+conda install -c olean fast-fps-metrics
+python -m fast_fps_metrics.cli
+```
+
 ### From Local Conda Build
 
 ```bash
